@@ -34,3 +34,7 @@ If a container fails, ECS replaces it automatically. The ALB routes traffic only
 
 ## Conclusion
 This architecture provides a secure, resilient, and scalable foundation for a containerized e-commerce application.
+
+
+<img width="2115" height="1152" alt="AWS E-COMMERCE" src="https://github.com/user-attachments/assets/70946d37-0e88-4b50-9930-cdc09a6307cd" />
+
